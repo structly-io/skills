@@ -1,0 +1,28 @@
+{
+  "version": "0.4.1",
+  "specifications": {
+    "openapi": "3.2.1",
+    "asyncapi": "3.1.0",
+    "arazzo": "1.1.0"
+  },
+  "stly": {
+    "document_authoring": "not_required",
+    "catalog": "Discover supported features through the installed CLI help, search, and schema. No server integration version range is guaranteed.",
+    "locally_checked": {
+      "version": "dev",
+      "source_commit": "751e16345c3a9a1f8f2bfb12881674530ef5b4d9",
+      "checks": [
+        "version",
+        "schema spec-documents register",
+        "schema spec-documents import-plan",
+        "schema spec-documents export-plan",
+        "spec-documents register --all --manifest <nonexistent temporary path> --dry-run"
+      ],
+      "server_integration": false
+    }
+  },
+  "installer": {
+    "name": "skills",
+    "version": "1.7.4"
+  }
+}

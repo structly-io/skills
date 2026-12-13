@@ -1,0 +1,15 @@
+arazzo: '1.1.0'
+info:
+  title: Order lookup workflow
+  version: '1.0.0'
+sourceDescriptions:
+  - name: orders
+    url: ./openapi.yml
+    type: openapi
+workflows:
+  - workflowId: listOrdersFlow
+    steps:
+      - stepId: listOrdersStep
+        operationId: listOrders
+        successCriteria:
+          - condition: $statusCode == 200

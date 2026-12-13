@@ -1,0 +1,55 @@
+{
+  "version": "0.4.1",
+  "specifications": {
+    "openapi": "3.2.1",
+    "asyncapi": "3.1.0",
+    "arazzo": "1.1.0"
+  },
+  "stly": {
+    "document_authoring": "not_required",
+    "catalog": "Discover supported features through the installed CLI help, search, and schema. No server integration version range is guaranteed.",
+    "locally_checked": {
+      "version": "dev",
+      "source_commit": "751e16345c3a9a1f8f2bfb12881674530ef5b4d9",
+      "checks": [
+        "version",
+        "schema spec-documents register",
+        "schema spec-documents import-plan",
+        "schema spec-documents export-plan",
+        "spec-documents register --all --manifest <nonexistent temporary path> --dry-run"
+      ],
+      "server_integration": false
+    }
+  },
+  "installer": {
+    "name": "skills",
+    "version": "1.7.4"
+  },
+  "source_commit": "e2fa53e77271f91a44caf34ea6686fc6b7152557",
+  "files": {
+    "README.md": "1681d4e79f1855cebc8757a5bc2c53fbb9b892dbcd8a8eeba462231c8ad7aff9",
+    "structly-sync-database/SKILL.md": "d154ac94fb108468291257c2a7903ad4ef49c57036bcd3e8a2d47a38199a9ec9",
+    "structly-sync-endpoint/SKILL.md": "cee92e867bbc0915e07bb8a76e6089cdac0fa9619505b0babbaa9ba6960d3c3a",
+    "structly-sync-host/SKILL.md": "94ddc3065b19d4a69ba44236d31c3d253876e3a50a63ff3a37fa3505418b4f5c",
+    "structly-sync-network-access/SKILL.md": "1252d8fa6288e04869a8f38c8c26ff7a2c91ac85a9ffe5dcb45415385379e5ce",
+    "structly-sync-queue/SKILL.md": "7e190d4557db77550e4fcd3499492ed2dacb58f533622ce102181572ddb14a28",
+    "structly-sync-repository/SKILL.md": "b49351a293097395e61de2704a19df2859236762afa61dd99bb98cbe2e0f2bcc",
+    "structly-sync-service/SKILL.md": "a90e74a9098c6fadef5a012db48c413dac1ec8b1ba3ce8000a6dc7e974fba735",
+    "structly-sync-system/SKILL.md": "ed6bd413572854f0739352efd1fdfc5abaf02f9fa8829ce211e3f3ed72e90247",
+    "structly-sync-workflow/SKILL.md": "3bbadfcbe5f150fdde0fa02e55cea5e025065a0b8afff1636e3f528149daf87d",
+    "structly-sync/SKILL.md": "beac0008773048f3b5d6d18d9f5f9679b9db158ccd2a4b644a97326e30877447",
+    "structly-sync/references/writes.md": "cd481502df1d228973ebd236ffd4e904d13067f080f4cc4b2962de05114a8547",
+    "structly/SKILL.md": "db45ffb143eb171248a99dd1363b7dcfe74368cd241d77b28c76acf32f246f96",
+    "structly/assets/arazzo.yml": "8c7ef482bfd485166a5fe78baf944b3f4e627091d709c3b1c4f08d349d9779d2",
+    "structly/assets/asyncapi.yml": "2d768857839a41aedee8a7cd04700b5c72608cc40f4be0dc2cea726c7b93bc88",
+    "structly/assets/openapi.yml": "fbbdc1fea3561bbc55dbfa71662771dcb0ef00ba83904ee46feaabdb41691c9b",
+    "structly/references/README.md": "d1da5fed9fbb0f629816561e707ad5d98c04d2083df7f207c954b7984e5d9ccc",
+    "structly/references/arazzo.md": "060b4dd78d7dd6804444b2064933a042a61adfba1c4bf70e9751f7eb5133b04f",
+    "structly/references/asyncapi.md": "4b874c5511c658bcd85f39dc3e21dbd88e46de25920b012689db0cf86d1c9591",
+    "structly/references/feedback.md": "cb599822c29324569d283f3a9e692849b9695a61f9568a216074eca8424e0c12",
+    "structly/references/hosts.md": "ec146df94376f20b903b6203c2e9d5b1fc66aa106ea965b9359a436b318911ef",
+    "structly/references/openapi.md": "43e4145b9b5113a01b7c72060fb06fba473dc97e0d8af7a8a4de10527b174b7c",
+    "structly/references/stly.md": "440aa2bcdebb7673897b0f12eff1f8d868c916a56cfeca3b45104c624902194c",
+    "version.json": "6cac8bd3ef04c8cae4916d6d28de730297837d4b627f3ff8aa383e0c52183ddd"
+  }
+}
