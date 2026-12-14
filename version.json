@@ -1,5 +1,5 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "specifications": {
     "openapi": "3.2.1",
     "asyncapi": "3.1.0",
@@ -23,6 +23,6 @@
   },
   "installer": {
     "name": "skills",
-    "version": "1.7.4"
+    "version": "1.10.1"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "specifications": {
     "openapi": "3.2.1",
     "asyncapi": "3.1.0",
@@ -23,11 +23,11 @@
   },
   "installer": {
     "name": "skills",
-    "version": "1.7.4"
+    "version": "1.10.1"
   },
-  "source_commit": "e2fa53e77271f91a44caf34ea6686fc6b7152557",
+  "source_commit": "dd713bed80eddcad97429fe87b3122fdd50bb8fa",
   "files": {
-    "README.md": "1681d4e79f1855cebc8757a5bc2c53fbb9b892dbcd8a8eeba462231c8ad7aff9",
+    "README.md": "72d6d32b7312ff4fdddd23a508add76a2d72b72a994b08f27a227725801a8201",
     "structly-sync-database/SKILL.md": "d154ac94fb108468291257c2a7903ad4ef49c57036bcd3e8a2d47a38199a9ec9",
     "structly-sync-endpoint/SKILL.md": "cee92e867bbc0915e07bb8a76e6089cdac0fa9619505b0babbaa9ba6960d3c3a",
     "structly-sync-host/SKILL.md": "94ddc3065b19d4a69ba44236d31c3d253876e3a50a63ff3a37fa3505418b4f5c",
@@ -50,6 +50,6 @@
     "structly/references/hosts.md": "ec146df94376f20b903b6203c2e9d5b1fc66aa106ea965b9359a436b318911ef",
     "structly/references/openapi.md": "43e4145b9b5113a01b7c72060fb06fba473dc97e0d8af7a8a4de10527b174b7c",
     "structly/references/stly.md": "440aa2bcdebb7673897b0f12eff1f8d868c916a56cfeca3b45104c624902194c",
-    "version.json": "6cac8bd3ef04c8cae4916d6d28de730297837d4b627f3ff8aa383e0c52183ddd"
+    "version.json": "a3b520a1b092db9bf95fbb29612ebee63967772a81c909e2ccd1960e45f34b53"
   }
 }
